@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Kcee Construction Limited</title>
+<meta name="description" content="Construction, renovation, project management, engineering, and design services from Kcee Construction Limited. Scope your project and get an indicative estimate.">
+<link rel="icon" href="img/KCEE.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress"></div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <img src="img/KCEE.jpg" alt="Kcee Construction Limited logo">
+      <span class="brand-text">Kcee Construction<small>Building &amp; Engineering, Lagos</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="nav-cta" href="#estimator">Get a Quote</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="title-block">
+    <div class="container">
+      <span class="sheet-label">KCL — Sheet 03 / Services</span>
+      <h1>What we build, manage, and design</h1>
+      <p class="lead">Five service lines covering the full life of a project — from first sketch to final handover.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-list-check"></i> Service lines</span>
+      <h2>Expand each service for details</h2>
+
+      <div style="margin-top:1.8rem;">
+        <details class="accordion-item reveal" open>
+          <summary><span class="icon"><i class="fas fa-building"></i></span> General Construction <span class="plus">+</span></summary>
+          <div class="accordion-body">
+            <p>Providing high-quality construction services for residential, commercial, and industrial projects — from groundworks and structural framing through to finishing.</p>
+            <p>Typically covers: site preparation, foundations and structural work, masonry, roofing, and finishing trades, coordinated under one point of contact.</p>
+          </div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary><span class="icon"><i class="fas fa-tools"></i></span> Renovation &amp; Remodeling <span class="plus">+</span></summary>
+          <div class="accordion-body">
+            <p>Transforming existing spaces with innovative remodeling and renovation solutions, whether you're updating a single room or reworking a whole building.</p>
+            <p>Typically covers: structural alterations, interior refits, upgrading finishes and services, and phased work that keeps a building usable during the project.</p>
+          </div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary><span class="icon"><i class="fas fa-hard-hat"></i></span> Project Management <span class="plus">+</span></summary>
+          <div class="accordion-body">
+            <p>Expert project oversight ensuring timely and cost-effective completion of construction projects, with a single team accountable for schedule, budget, and quality.</p>
+            <p>Typically covers: contractor and vendor coordination, progress tracking, budget monitoring, and site safety compliance.</p>
+          </div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary><span class="icon"><i class="fas fa-drafting-compass"></i></span> Engineering <span class="plus">+</span></summary>
+          <div class="accordion-body">
+            <p>Our expert engineers ensure the highest standards of quality and safety in all our projects, from structural assessment through to on-site supervision.</p>
+            <p>Typically covers: structural engineering input, site supervision, materials and workmanship checks, and compliance with relevant building standards.</p>
+          </div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary><span class="icon"><i class="fas fa-pencil-ruler"></i></span> Design &amp; Planning <span class="plus">+</span></summary>
+          <div class="accordion-body">
+            <p>From concept to completion, we provide innovative and sustainable design solutions tailored to how you plan to use the space.</p>
+            <p>Typically covers: concept design, space planning, drawings for approval, and coordination with engineering before construction begins.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--concrete" id="estimator">
+    <div class="container">
+      <div class="estimator reveal">
+        <span class="eyebrow"><i class="fas fa-ruler-combined"></i> Project scope tool</span>
+        <h2>Scope your project</h2>
+        <p class="lead">Fill in a few details and we'll put together a message with everything we need to send you an indicative quote. This isn't an automatic price — a real quote follows a site visit and a look at your drawings.</p>
+
+        <form id="estimator-form">
+          <div class="estimator-form">
+            <div class="field">
+              <label for="project_type">Project type</label>
+              <select id="project_type" name="project_type" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>New building</option>
+                <option>Renovation / remodeling</option>
+                <option>Extension</option>
+                <option>Project management only</option>
+                <option>Design &amp; planning only</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="size">Approx. floor size (sqm)</label>
+              <input type="number" id="size" name="size" min="1" placeholder="e.g. 150" required>
+            </div>
+            <div class="field">
+              <label for="finish">Finish level</label>
+              <select id="finish" name="finish" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>Basic / functional</option>
+                <option>Standard</option>
+                <option>High-end / premium</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timeframe">Target start</label>
+              <select id="timeframe" name="timeframe" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>As soon as possible</option>
+                <option>Within 3 months</option>
+                <option>3–6 months</option>
+                <option>Just planning ahead</option>
+              </select>
+            </div>
+            <div class="field field-full">
+              <label for="location">Project location</label>
+              <input type="text" id="location" name="location" placeholder="e.g. Lekki, Lagos">
+            </div>
+          </div>
+          <div style="margin-top:1.6rem;">
+            <button type="submit" class="btn btn-amber"><i class="fas fa-paper-plane"></i> Build my request</button>
+          </div>
+        </form>
+
+        <div class="estimator-summary" id="estimator-summary">
+          <dl>
+            <dt>Project type</dt><dd id="es-type"></dd>
+            <dt>Size</dt><dd id="es-size"></dd>
+            <dt>Finish</dt><dd id="es-finish"></dd>
+            <dt>Location</dt><dd id="es-location"></dd>
+            <dt>Target start</dt><dd id="es-timeframe"></dd>
+          </dl>
+          <div class="estimator-actions">
+            <a id="estimator-whatsapp" href="#" target="_blank" rel="noopener" class="btn btn-amber"><i class="fab fa-whatsapp"></i> Send via WhatsApp</a>
+            <button id="estimator-email" type="button" class="btn btn-outline"><i class="fas fa-envelope"></i> Send via contact form</button>
+          </div>
+          <p class="estimator-note">This request goes straight to KCL — we'll follow up to confirm details and, where needed, arrange a site visit before quoting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-circle-question"></i> Common questions</span>
+      <h2>Frequently asked questions</h2>
+      <div class="faq" style="margin-top:1.8rem;max-width:760px;">
+        <details class="accordion-item reveal">
+          <summary>How do I get a quote? <span class="plus">+</span></summary>
+          <div class="accordion-body"><p>Use the project scope tool above, or reach us directly through the <a href="contact.html" style="color:var(--amber-deep);font-weight:700;">contact page</a>. We'll follow up to confirm scope and, for most projects, arrange a site visit before quoting.</p></div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary>What areas do you serve? <span class="plus">+</span></summary>
+          <div class="accordion-body"><p>We're based in Lagos with offices in Surulere and Mushin, and our MD/CEO currently oversees projects in Lagos and other states in Nigeria.</p></div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary>Do you handle both residential and commercial projects? <span class="plus">+</span></summary>
+          <div class="accordion-body"><p>Yes — our services cover residential, commercial, and industrial projects, from general construction through to engineering and design.</p></div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary>How long does a typical project take? <span class="plus">+</span></summary>
+          <div class="accordion-body"><p>Timelines vary depending on scope, size, and site conditions. Once we understand your project, we'll give you a realistic schedule as part of the quote.</p></div>
+        </details>
+        <details class="accordion-item reveal">
+          <summary>What's the process once I get in touch? <span class="plus">+</span></summary>
+          <div class="accordion-body"><p>We start with a conversation about what you need, followed by a site visit where relevant, then a proposal covering scope, timeline, and cost before any work begins.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--concrete">
+    <div class="container">
+      <div class="tick-divider"><span>Our projects</span></div>
+      <span class="eyebrow"><i class="fas fa-camera"></i> On site</span>
+      <h2>Recent project photos</h2>
+      <div class="gallery-grid" style="margin-top:2rem;">
+        <figure class="gallery-item reveal"><button type="button" data-lightbox-src="img/site1.jpg" data-lightbox-alt="Construction site"><img src="img/site1.jpg" alt="Construction site" loading="lazy"></button><figcaption>Construction site</figcaption></figure>
+        <figure class="gallery-item reveal"><button type="button" data-lightbox-src="img/site3.jpg" data-lightbox-alt="Road construction"><img src="img/site3.jpg" alt="Road construction" loading="lazy"></button><figcaption>Road construction</figcaption></figure>
+        <figure class="gallery-item reveal"><button type="button" data-lightbox-src="img/site4.jpg" data-lightbox-alt="Skyscraper development"><img src="img/site4.jpg" alt="Skyscraper development" loading="lazy"></button><figcaption>Skyscraper development</figcaption></figure>
+        <figure class="gallery-item reveal"><button type="button" data-lightbox-src="img/site5.jpg" data-lightbox-alt="Concrete work"><img src="img/site5.jpg" alt="Concrete work" loading="lazy"></button><figcaption>Concrete work</figcaption></figure>
+      </div>
+      <div class="text-center" style="margin-top:2.2rem;">
+        <a href="gallery.html" class="btn btn-navy"><i class="fas fa-images"></i> View full gallery</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:1rem;">
+          <img src="img/KCEE.jpg" alt="Kcee Construction Limited logo">
+          <span class="brand-text" style="color:var(--white);">Kcee Construction<small>Building &amp; Engineering, Lagos</small></span>
+        </div>
+        <p style="font-size:0.9rem;opacity:0.85;max-width:36ch;">Construction, engineering, and project management for residential, commercial, and industrial clients.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/profile.php?id=61573677315671&sfnsn=mo&mibextid=RUbZ1f" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@kceeconstructionl?_t=ZN-8ujRHkmVCS2&_r=1" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://www.instagram.com/kceeconstructionltdng?igsh=MWNiemphOG5zczJ1cw==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a href="tel:+2348074987533"><i class="fas fa-phone"></i>&nbsp; +234 807 498 7533</a></li>
+          <li><a href="mailto:info@kceeconstructionltd.com"><i class="fas fa-envelope"></i>&nbsp; info@kceeconstructionltd.com</a></li>
+          <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i>&nbsp; Surulere &amp; Mushin, Lagos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> Kcee Construction Limited. All rights reserved.</span>
+      <span>KCL / Lagos, Nigeria</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox">
+  <button class="lightbox-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
+  <button class="lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+  <figure>
+    <img src="" alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button class="lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
